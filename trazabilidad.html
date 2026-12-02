@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Trazabilidad - BioPulse IA</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+
+<body>
+
+
+    <header class="barra-superior">
+
+        <div class="nombre-sistema">
+            <img
+             src="imagenes/logo-biopulse.png"
+             alt="Logotipo de BioPulse IA"
+             class="logo-barra"
+            >
+            <span>BioPulse IA </span> 
+        </div>
+
+
+        <div class="informacion-usuario">
+
+            <span>Administrador</span>
+
+            <span class="idioma-dashboard">
+                Español
+            </span>
+
+        </div>
+
+    </header>
+
+
+
+    <div class="contenedor-dashboard">
+
+
+        <aside class="menu-lateral">
+
+            <div class="menu-titulo">
+                Menú principal
+            </div>
+
+
+            <a href="dashboard.html" class="menu-opcion">
+                Dashboard
+            </a>
+
+
+            <a href="muestras.html" class="menu-opcion">
+                Muestras
+            </a>
+
+
+            <a href="resultados.html" class="menu-opcion">
+                Resultados
+            </a>
+
+
+            <a href="historial.html" class="menu-opcion">
+                Historial
+            </a>
+
+
+            <a href="trazabilidad.html" class="menu-opcion activa">
+                Trazabilidad
+            </a>
+
+
+            <a href="reportes.html" class="menu-opcion">
+                Reportes
+            </a>
+
+
+            <a href="estadisticas.html" class="menu-opcion">
+                Estadísticas
+            </a>
+
+
+            <a href="validacion.html" class="menu-opcion">
+                Validación
+            </a>
+
+
+            <a href="personal.html" class="menu-opcion">
+                Personal autorizado
+            </a>
+
+
+            <a href="index.html" class="menu-opcion cerrar-sesion">
+                Cerrar sesión
+            </a>
+
+        </aside>
+
+
+
+        <main class="contenido-dashboard">
+
+
+            <div class="encabezado-dashboard">
+
+                <h1>
+                    Trazabilidad de muestras
+                </h1>
+
+                <p>
+                    Seguimiento de las etapas y eventos asociados a cada muestra.
+                </p>
+
+            </div>
+
+
+
+            <section class="panel-dashboard">
+
+                <h2>
+                    Consultar trazabilidad
+                </h2>
+
+
+                <div class="grupo-formulario">
+
+                    <label for="codigoTrazabilidad">
+                        Código de muestra
+                    </label>
+
+                    <input
+                        type="text"
+                        id="codigoTrazabilidad"
+                        placeholder="Ejemplo: M-2026-0015"
+                    >
+
+                </div>
+
+
+                <button
+                    type="button"
+                    class="boton-principal"
+                    id="botonTrazabilidad"
+                >
+                    Consultar trazabilidad
+                </button>
+
+
+                <div id="mensajeTrazabilidad"></div>
+
+            </section>
+
+
+
+            <section class="panel-dashboard">
+
+                <h2>
+                    Seguimiento de la muestra M-2026-0015
+                </h2>
+
+
+                <div class="linea-trazabilidad">
+
+
+                    <div class="evento-trazabilidad">
+
+                        <div class="numero-evento">
+                            1
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Muestra recibida
+                            </h3>
+
+                            <p>
+                                03/09/2026 - 08:15
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="evento-trazabilidad">
+
+                        <div class="numero-evento">
+                            2
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Muestra registrada
+                            </h3>
+
+                            <p>
+                                03/09/2026 - 08:25
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="evento-trazabilidad">
+
+                        <div class="numero-evento">
+                            3
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Análisis microbiológico
+                            </h3>
+
+                            <p>
+                                03/09/2026 - 10:30
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="evento-trazabilidad">
+
+                        <div class="numero-evento">
+                            4
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Resultado registrado
+                            </h3>
+
+                            <p>
+                                03/09/2026 - 14:20
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="evento-trazabilidad">
+
+                        <div class="numero-evento">
+                            5
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Resultado validado
+                            </h3>
+
+                            <p>
+                                03/09/2026 - 15:05
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+        </main>
+
+    </div>
+
+
+
+    <script src="trazabilidad.js"></script>
+
+</body>
+
+</html>

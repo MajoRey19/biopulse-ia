@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BioPulse AI | Inicio de sesión</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body class="pagina-login">
+
+    <!-- Decoración científica del fondo -->
+    <div class="fondo-cientifico" aria-hidden="true">
+        <span class="orbita orbita-1"></span>
+        <span class="orbita orbita-2"></span>
+        <span class="orbita orbita-3"></span>
+        <span class="particula particula-1"></span>
+        <span class="particula particula-2"></span>
+        <span class="particula particula-3"></span>
+    </div>
+
+    <!-- Selector de idioma -->
+    <div class="idioma">
+        <label for="selectorIdioma">Idioma / Language</label>
+
+        <select id="selectorIdioma" aria-label="Seleccionar idioma">
+            <option value="es">Español</option>
+            <option value="en">English</option>
+            <option value="pt">Português</option>
+            <option value="fr">Français</option>
+            <option value="it">Italiano</option>
+            <option value="de">Deutsch</option>
+        </select>
+    </div>
+
+    <!-- Área principal -->
+    <main class="login-container">
+
+        <section class="login-box" aria-labelledby="titulo">
+
+            <!-- Marco que da profundidad al logo -->
+            <div class="logo-marco">
+                <img
+                    src="imagenes/logo-biopulse.png"
+                    alt="Logotipo de BioPulse AI"
+                    class="logo"
+                >
+            </div>
+
+            <div class="identidad">
+                <h1 id="titulo">BioPulse IA</h1>
+
+                <p class="subtitulo" id="subtitulo">
+                    Sistema de Control de Resultados Microbiológicos
+                </p>
+            </div>
+
+            <div class="separador-visual">
+                <span></span>
+                <span class="separador-punto"></span>
+                <span></span>
+            </div>
+
+            <p class="texto-bienvenida" id="textoBienvenida">
+                Bienvenido. Ingrese sus datos para continuar.
+            </p>
+
+            <form id="formularioLogin">
+
+                <div class="campo-login">
+                    <label for="usuario" id="textoUsuario">
+                        Correo electrónico / Usuario
+                    </label>
+
+                    <input
+                        type="text"
+                        id="usuario"
+                        name="usuario"
+                        placeholder="Ingrese su usuario"
+                        autocomplete="username"
+                        required
+                    >
+                </div>
+
+                <div class="campo-login">
+                    <label for="clave" id="textoClave">
+                        Contraseña
+                    </label>
+
+                    <input
+                        type="password"
+                        id="clave"
+                        name="clave"
+                        placeholder="Ingrese su contraseña"
+                        autocomplete="current-password"
+                        required
+                    >
+                </div>
+
+                <div class="opciones-login">
+                    <label class="recordar-opcion" for="recordar">
+                        <input type="checkbox" id="recordar">
+                        <span id="textoRecordar">Recordarme</span>
+                    </label>
+
+                    <a href="#" class="enlace" id="olvidoClave">
+                        ¿Olvidó su contraseña?
+                    </a>
+                </div>
+
+                <button type="submit" id="botonLogin">
+                    <span id="textoBoton">Iniciar sesión</span>
+                    <span class="flecha-login" aria-hidden="true">→</span>
+                </button>
+
+            </form>
+
+            <p id="mensaje" role="status" aria-live="polite"></p>
+
+            <div class="pie-login">
+                <span class="indicador-pulso"></span>
+                <span id="textoPie">TECNOLOGÍA AL SERVICIO DEL LABORATORIO</span>
+            </div>
+
+            <p class="aviso-demo" id="avisoDemo">
+                Prototipo demostrativo. No utilizar para decisiones clínicas reales.
+            </p>
+
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

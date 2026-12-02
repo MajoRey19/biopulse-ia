@@ -1,0 +1,2066 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F7FAFC;
+}
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.login-box {
+    width: 400px;
+    background-color: white;
+    padding: 35px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.logo {
+    width: 100px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    color: #1A365D;
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.subtitulo {
+    color: #555555;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    text-align: left;
+    color: #1A365D;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #2B6CB0;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+button {
+    width: 100%;
+    height: 44px;
+    background-color: #1A365D;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2B6CB0;
+}
+
+.enlace {
+    display: block;
+    margin-top: 18px;
+    color: #2B6CB0;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+#mensaje {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.idioma {
+    position: absolute;
+    top: 25px;
+    right: 35px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.idioma label {
+    color: #1A365D;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.idioma select {
+    padding: 8px 10px;
+    border: 1px solid #2B6CB0;
+    border-radius: 6px;
+    background-color: white;
+    color: #1A365D;
+    font-size: 14px;
+}
+
+/* =========================================
+   DASHBOARD
+   ========================================= */
+
+
+.barra-superior {
+    height: 70px;
+    background-color: #1A365D;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 30px;
+}
+
+
+.nombre-sistema {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+.informacion-usuario {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    font-size: 14px;
+}
+
+
+.idioma-dashboard {
+    padding: 8px 12px;
+    border: 1px solid white;
+    border-radius: 6px;
+}
+
+
+/* Contenedor del dashboard */
+
+.contenedor-dashboard {
+    display: flex;
+    min-height: calc(100vh - 70px);
+}
+
+
+/* Menú lateral */
+
+.menu-lateral {
+    width: 230px;
+    background-color: white;
+
+    padding: 25px 15px;
+
+    box-shadow: 2px 0 8px rgba(0, 0, 0, 0.08);
+}
+
+
+.menu-titulo {
+    color: #1A365D;
+    font-size: 16px;
+    font-weight: bold;
+
+    margin-bottom: 20px;
+    padding-left: 10px;
+}
+
+
+.menu-opcion {
+    display: block;
+
+    padding: 12px 10px;
+    margin-bottom: 5px;
+
+    color: #1A365D;
+
+    text-decoration: none;
+
+    border-radius: 6px;
+
+    font-size: 14px;
+}
+
+
+.menu-opcion:hover {
+    background-color: #F7FAFC;
+    color: #2B6CB0;
+}
+
+
+.menu-opcion.activa {
+    background-color: #1A365D;
+    color: white;
+}
+
+
+.cerrar-sesion {
+    margin-top: 25px;
+}
+
+
+/* Contenido */
+
+.contenido-dashboard {
+    flex: 1;
+
+    padding: 35px;
+
+    background-color: #F7FAFC;
+}
+
+
+.encabezado-dashboard h1 {
+    color: #1A365D;
+
+    font-size: 26px;
+
+    margin-bottom: 5px;
+}
+
+
+.encabezado-dashboard p {
+    color: #555555;
+
+    font-size: 14px;
+
+    margin-top: 0;
+}
+
+
+/* Tarjetas */
+
+.tarjetas {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+
+    margin-top: 30px;
+}
+
+
+.tarjeta {
+    background-color: white;
+
+    padding: 20px;
+
+    border-radius: 8px;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+
+.tarjeta h3 {
+    color: #1A365D;
+
+    font-size: 16px;
+
+    margin-top: 0;
+}
+
+
+.tarjeta p {
+    color: #555555;
+
+    font-size: 13px;
+}
+
+
+.tarjeta .numero {
+    color: #2B6CB0;
+
+    font-size: 30px;
+
+    font-weight: bold;
+
+    margin: 10px 0;
+}
+
+
+/* Paneles inferiores */
+
+.paneles-dashboard {
+    display: grid;
+
+    grid-template-columns: 2fr 1fr;
+
+    gap: 20px;
+
+    margin-top: 25px;
+}
+
+
+.panel-dashboard {
+    background-color: white;
+
+    padding: 25px;
+
+    border-radius: 8px;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+
+.panel-dashboard h2 {
+    color: #1A365D;
+
+    font-size: 18px;
+
+    margin-top: 0;
+}
+
+
+/* Gráfico */
+
+.grafico-simulacion {
+    height: 230px;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: space-around;
+
+    gap: 15px;
+
+    padding: 20px;
+
+    border-bottom: 1px solid #dddddd;
+}
+
+
+.barra-grafico {
+    width: 50px;
+
+    background-color: #2B6CB0;
+
+    color: white;
+
+    text-align: center;
+
+    font-size: 12px;
+
+    padding-top: 8px;
+
+    border-radius: 6px 6px 0 0;
+}
+
+
+.barra-1 {
+    height: 65px;
+}
+
+
+.barra-2 {
+    height: 110px;
+}
+
+
+.barra-3 {
+    height: 90px;
+}
+
+
+.barra-4 {
+    height: 150px;
+}
+
+
+.barra-5 {
+    height: 125px;
+}
+
+
+.texto-grafico {
+    color: #555555;
+
+    font-size: 13px;
+
+    margin-top: 15px;
+}
+
+
+/* Alertas */
+
+.alerta {
+    padding: 15px;
+
+    border-radius: 6px;
+
+    margin-bottom: 12px;
+
+    font-size: 13px;
+}
+
+
+.alerta p {
+    margin-bottom: 0;
+
+    color: #555555;
+}
+
+
+.alerta-roja {
+    border-left: 5px solid #E53E3E;
+
+    background-color: #FFF5F5;
+}
+
+
+.alerta-amarilla {
+    border-left: 5px solid #D69E2E;
+
+    background-color: #FFFAF0;
+}
+
+/* =========================================
+   FORMULARIOS
+   ========================================= */
+
+
+.grupo-formulario {
+    margin-bottom: 20px;
+}
+
+
+.grupo-formulario label {
+    margin-bottom: 7px;
+}
+
+
+.grupo-formulario input,
+.grupo-formulario select {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 12px;
+
+    border: 1px solid #2B6CB0;
+
+    border-radius: 6px;
+
+    font-size: 14px;
+
+    background-color: white;
+}
+
+
+.boton-principal {
+    height: 44px;
+
+    padding: 0 20px;
+
+    background-color: #1A365D;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 6px;
+
+    font-size: 14px;
+
+    cursor: pointer;
+}
+
+
+.boton-principal:hover {
+    background-color: #2B6CB0;
+}
+
+
+#mensajeMuestra {
+    margin-top: 15px;
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   TABLA DE MUESTRAS
+   ========================================= */
+
+
+.tabla-muestras {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin-top: 20px;
+
+    font-size: 14px;
+}
+
+
+.tabla-muestras th {
+    background-color: #1A365D;
+
+    color: white;
+
+    padding: 12px;
+
+    text-align: left;
+}
+
+
+.tabla-muestras td {
+    padding: 12px;
+
+    border-bottom: 1px solid #dddddd;
+
+    color: #444444;
+}
+
+
+.tabla-muestras tr:hover {
+    background-color: #F7FAFC;
+}
+
+#mensajeResultado {
+    margin-top: 15px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+#mensajeHistorial {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+
+#mensajeTrazabilidad {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+
+.linea-trazabilidad {
+    border-left: 3px solid #2B6CB0;
+    margin-left: 20px;
+    padding-left: 30px;
+}
+
+
+.evento-trazabilidad {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+
+.numero-evento {
+    width: 35px;
+    height: 35px;
+    background-color: #2B6CB0;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+
+.evento-trazabilidad h3 {
+    color: #1A365D;
+    font-size: 16px;
+    margin: 0 0 5px 0;
+}
+
+
+.evento-trazabilidad p {
+    color: #555555;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* ESTILOS PARA REPORTES */
+
+#mensajeReporte {
+    margin-top: 15px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+.resumen-reportes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+
+.tarjeta-reporte {
+    background-color: #F7FAFC;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #E2E8F0;
+}
+
+
+.tarjeta-reporte h3 {
+    color: #1A365D;
+    font-size: 14px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+
+.numero-reporte {
+    color: #2B6CB0;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* ESTILOS PARA ESTADÍSTICAS */
+
+#mensajeEstadistica {
+    margin-top: 15px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.resumen-estadisticas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.tarjeta-estadistica {
+    background-color: #F7FAFC;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #E2E8F0;
+}
+
+.tarjeta-estadistica h3 {
+    color: #1A365D;
+    font-size: 14px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.numero-estadistica {
+    color: #2B6CB0;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.grafico-estadisticas {
+    height: 280px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    gap: 20px;
+    padding: 20px;
+    border-bottom: 1px solid #dddddd;
+}
+
+.columna-grafico {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    height: 100%;
+    gap: 10px;
+}
+
+.barra-estadistica {
+    width: 60px;
+    background-color: #2B6CB0;
+    color: white;
+    text-align: center;
+    padding-top: 8px;
+    border-radius: 6px 6px 0 0;
+    font-size: 13px;
+}
+
+.barra-estadistica-1 {
+    height: 180px;
+}
+
+.barra-estadistica-2 {
+    height: 130px;
+}
+
+.barra-estadistica-3 {
+    height: 105px;
+}
+
+.barra-estadistica-4 {
+    height: 80px;
+}
+
+.barra-estadistica-5 {
+    height: 45px;
+}
+
+.columna-grafico span {
+    color: #555555;
+    font-size: 12px;
+    text-align: center;
+}
+
+.texto-grafico {
+    color: #555555;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.tabla-estadisticas {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.tabla-estadisticas th {
+    background-color: #1A365D;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+.tabla-estadisticas td {
+    padding: 12px;
+    border-bottom: 1px solid #dddddd;
+    color: #444444;
+}
+
+.tabla-estadisticas tr:hover {
+    background-color: #F7FAFC;
+}
+
+/* ESTILOS PARA VALIDACIÓN */
+
+.texto-validacion {
+    color: #555555;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.resultado-validacion {
+    background-color: #F7FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.informacion-resultado {
+    flex: 1;
+}
+
+.informacion-resultado h3 {
+    color: #1A365D;
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.informacion-resultado p {
+    color: #555555;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.acciones-validacion {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+    min-width: 180px;
+}
+
+.boton-validar,
+.boton-revision {
+    height: 44px;
+    padding: 0 15px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.boton-validar {
+    background-color: #1A365D;
+    color: white;
+    border: none;
+}
+
+.boton-validar:hover {
+    background-color: #2B6CB0;
+}
+
+.boton-revision {
+    background-color: white;
+    color: #E53E3E;
+    border: 1px solid #E53E3E;
+}
+
+.boton-revision:hover {
+    background-color: #FFF5F5;
+}
+
+#mensajeValidacion {
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.tabla-validacion {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.tabla-validacion th {
+    background-color: #1A365D;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+.tabla-validacion td {
+    padding: 12px;
+    border-bottom: 1px solid #dddddd;
+    color: #444444;
+}
+
+.tabla-validacion tr:hover {
+    background-color: #F7FAFC;
+}
+
+/* =========================================
+   PERSONAL AUTORIZADO
+   ========================================= */
+
+#mensajePersonal {
+    margin-top: 15px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.tabla-personal {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.tabla-personal th {
+    background-color: #1A365D;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+.tabla-personal td {
+    padding: 12px;
+    border-bottom: 1px solid #dddddd;
+    color: #444444;
+}
+
+.tabla-personal tr:hover {
+    background-color: #F7FAFC;
+}
+
+
+
+/* =====================================================
+   BIOPULSE AI - MEJORA VISUAL EV03
+   Agregar al FINAL del archivo estilos.css
+   ===================================================== */
+
+/* 1. Colores y estilos generales */
+:root {
+    --azul-oscuro: #17365D;
+    --azul-principal: #245A91;
+    --azul-claro: #EAF2FA;
+    --fondo-general: #F3F6FA;
+    --blanco: #FFFFFF;
+    --texto-principal: #243447;
+    --texto-secundario: #64748B;
+    --borde: #DCE4ED;
+    --verde: #21845B;
+    --verde-fondo: #E9F7EF;
+    --amarillo: #A66B00;
+    --amarillo-fondo: #FFF5D9;
+    --rojo: #C0392B;
+    --rojo-fondo: #FDEDEC;
+    --sombra-suave: 0 5px 18px rgba(23, 54, 93, 0.07);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--fondo-general);
+    color: var(--texto-principal);
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.5;
+}
+
+/* 2. Inicio de sesión */
+.login-container {
+    padding: 30px 18px;
+    background:
+        radial-gradient(circle at top left, #E1ECF8 0, transparent 40%),
+        var(--fondo-general);
+}
+
+.login-box {
+    width: 100%;
+    max-width: 430px;
+    padding: 40px;
+    border: 1px solid var(--borde);
+    border-radius: 18px;
+    box-shadow: 0 14px 40px rgba(23, 54, 93, 0.12);
+}
+
+.logo {
+    width: 94px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.login-box h1 {
+    color: var(--azul-oscuro);
+    letter-spacing: -0.5px;
+}
+
+.subtitulo {
+    line-height: 1.6;
+    color: var(--texto-secundario);
+}
+
+.login-box input,
+.grupo-formulario input,
+.grupo-formulario select,
+.idioma select {
+    background-color: var(--blanco);
+    border: 1px solid #C8D4E2;
+    border-radius: 8px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.login-box input:focus,
+.grupo-formulario input:focus,
+.grupo-formulario select:focus,
+.idioma select:focus {
+    outline: none;
+    border-color: var(--azul-principal);
+    box-shadow: 0 0 0 3px rgba(36, 90, 145, 0.13);
+}
+
+.login-box button,
+.boton-principal {
+    background-color: var(--azul-oscuro);
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.login-box button:hover,
+.boton-principal:hover {
+    background-color: var(--azul-principal);
+}
+
+/* 3. Barra superior */
+.barra-superior {
+    min-height: 72px;
+    height: auto;
+    padding: 14px 28px;
+    background: linear-gradient(110deg, #142D4E, #245A91);
+    box-shadow: 0 3px 12px rgba(23, 54, 93, 0.14);
+}
+
+.nombre-sistema {
+    font-size: 23px;
+    letter-spacing: 0.2px;
+}
+
+.informacion-usuario {
+    gap: 14px;
+}
+
+.idioma-dashboard {
+    border-color: rgba(255, 255, 255, 0.45);
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+/* 4. Menú de navegación */
+.menu-lateral {
+    flex: 0 0 238px;
+    width: 238px;
+    padding: 25px 14px;
+    border-right: 1px solid var(--borde);
+    box-shadow: none;
+}
+
+.menu-titulo {
+    padding: 0 12px 12px;
+    margin-bottom: 12px;
+    color: var(--texto-secundario);
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.menu-opcion {
+    margin-bottom: 6px;
+    padding: 12px 14px;
+    border-radius: 8px;
+    color: #42536A;
+    font-size: 14px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.menu-opcion:hover {
+    background-color: var(--azul-claro);
+    color: var(--azul-oscuro);
+}
+
+.menu-opcion.activa {
+    background-color: var(--azul-oscuro);
+    color: var(--blanco);
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(23, 54, 93, 0.15);
+}
+
+.cerrar-sesion {
+    margin-top: 28px;
+    border-top: 1px solid var(--borde);
+    border-radius: 0 0 8px 8px;
+    padding-top: 18px;
+}
+
+/* 5. Área de contenido */
+.contenido-dashboard {
+    min-width: 0;
+    padding: 32px;
+    background-color: var(--fondo-general);
+}
+
+.encabezado-dashboard {
+    margin-bottom: 24px;
+}
+
+.encabezado-dashboard h1 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    color: var(--azul-oscuro);
+    font-size: clamp(22px, 2vw, 29px);
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.encabezado-dashboard p {
+    color: var(--texto-secundario);
+    line-height: 1.6;
+}
+
+/* 6. Tarjetas de indicadores */
+.tarjetas {
+    gap: 18px;
+    margin-top: 24px;
+}
+
+.tarjeta,
+.tarjeta-reporte,
+.tarjeta-estadistica {
+    min-width: 0;
+    background-color: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    box-shadow: var(--sombra-suave);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tarjeta:hover,
+.tarjeta-reporte:hover,
+.tarjeta-estadistica:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(23, 54, 93, 0.11);
+}
+
+.tarjeta h3,
+.tarjeta-reporte h3,
+.tarjeta-estadistica h3 {
+    color: var(--texto-secundario);
+    font-weight: 600;
+}
+
+.tarjeta .numero,
+.numero-reporte,
+.numero-estadistica {
+    color: var(--azul-principal);
+    font-variant-numeric: tabular-nums;
+}
+
+/* 7. Paneles */
+.paneles-dashboard {
+    gap: 20px;
+    margin-top: 24px;
+}
+
+.panel-dashboard {
+    min-width: 0;
+    padding: 24px;
+    background-color: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    box-shadow: var(--sombra-suave);
+}
+
+.panel-dashboard h2 {
+    padding-bottom: 12px;
+    border-bottom: 1px solid #EDF1F5;
+    color: var(--azul-oscuro);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+/* 8. Formularios y controles */
+.grupo-formulario {
+    margin-bottom: 18px;
+}
+
+.grupo-formulario label,
+.login-box label {
+    color: #344A63;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.grupo-formulario input,
+.grupo-formulario select {
+    min-height: 44px;
+    color: var(--texto-principal);
+}
+
+.grupo-formulario input::placeholder,
+.login-box input::placeholder {
+    color: #94A3B8;
+}
+
+.boton-principal {
+    width: auto;
+    min-width: 170px;
+    min-height: 44px;
+    padding: 0 20px;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid #9CC5F0;
+    outline-offset: 2px;
+}
+
+/* 9. Tablas de información */
+.tabla-muestras,
+.tabla-estadisticas,
+.tabla-validacion,
+.tabla-personal {
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 13px;
+}
+
+.tabla-muestras th,
+.tabla-estadisticas th,
+.tabla-validacion th,
+.tabla-personal th {
+    padding: 14px 12px;
+    background-color: #EAF0F7;
+    color: var(--azul-oscuro);
+    font-weight: 700;
+    border-bottom: 1px solid var(--borde);
+}
+
+.tabla-muestras td,
+.tabla-estadisticas td,
+.tabla-validacion td,
+.tabla-personal td {
+    padding: 13px 12px;
+    color: #42536A;
+    border-bottom: 1px solid #E9EEF4;
+    vertical-align: middle;
+}
+
+.tabla-muestras tr:hover td,
+.tabla-estadisticas tr:hover td,
+.tabla-validacion tr:hover td,
+.tabla-personal tr:hover td {
+    background-color: #F5F9FD;
+}
+
+/* Permite desplazar tablas anchas en pantallas pequeñas */
+.panel-dashboard {
+    overflow-x: auto;
+}
+
+/* 10. Alertas */
+.alerta {
+    padding: 15px 16px;
+    border: 1px solid transparent;
+    border-radius: 9px;
+    line-height: 1.5;
+}
+
+.alerta-roja {
+    background-color: var(--rojo-fondo);
+    border-color: #F5C6C2;
+    border-left: 4px solid var(--rojo);
+}
+
+.alerta-amarilla {
+    background-color: var(--amarillo-fondo);
+    border-color: #F3DEA1;
+    border-left: 4px solid #D69E2E;
+}
+
+.alerta strong {
+    color: var(--texto-principal);
+}
+
+/* 11. Gráficos de demostración */
+.grafico-simulacion,
+.grafico-estadisticas {
+    border-bottom-color: var(--borde);
+}
+
+.barra-grafico,
+.barra-estadistica {
+    background: linear-gradient(180deg, #4F86BD, #245A91);
+}
+
+/* 12. Trazabilidad */
+.linea-trazabilidad {
+    border-left-color: #A9C5E2;
+}
+
+.numero-evento {
+    background-color: var(--azul-principal);
+    box-shadow: 0 0 0 4px var(--azul-claro);
+}
+
+/* 13. Validación */
+.resultado-validacion {
+    background-color: #F8FAFD;
+    border-color: var(--borde);
+    border-radius: 10px;
+}
+
+.boton-validar {
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.boton-revision {
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+/* 14. Adaptación a tabletas */
+@media (max-width: 1100px) {
+    .tarjetas,
+    .resumen-reportes,
+    .resumen-estadisticas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .paneles-dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .contenido-dashboard {
+        padding: 24px;
+    }
+
+    .menu-lateral {
+        flex-basis: 210px;
+        width: 210px;
+    }
+}
+
+/* 15. Adaptación a celulares */
+@media (max-width: 700px) {
+    .barra-superior {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+        padding: 16px 18px;
+    }
+
+    .informacion-usuario {
+        flex-wrap: wrap;
+        gap: 10px;
+        font-size: 13px;
+    }
+
+    .contenedor-dashboard {
+        flex-direction: column;
+    }
+
+    .menu-lateral {
+        width: 100%;
+        flex: auto;
+        padding: 12px;
+        border-right: none;
+        border-bottom: 1px solid var(--borde);
+    }
+
+    .menu-titulo {
+        margin-bottom: 8px;
+    }
+
+    .menu-opcion {
+        display: inline-block;
+        margin: 3px;
+        padding: 9px 11px;
+        font-size: 12px;
+    }
+
+    .cerrar-sesion {
+        margin-top: 3px;
+        border-top: none;
+        padding-top: 9px;
+    }
+
+    .contenido-dashboard {
+        padding: 20px 14px;
+    }
+
+    .tarjetas,
+    .resumen-reportes,
+    .resumen-estadisticas {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .panel-dashboard {
+        padding: 18px;
+    }
+
+    .resultado-validacion {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .acciones-validacion {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .grafico-simulacion,
+    .grafico-estadisticas {
+        gap: 8px;
+        padding: 12px 4px;
+    }
+
+    .barra-grafico {
+        max-width: 42px;
+    }
+
+    .barra-estadistica {
+        width: 38px;
+    }
+
+    .login-box {
+        padding: 28px 22px;
+    }
+
+    .idioma {
+        position: static;
+        justify-content: flex-end;
+        padding: 15px 18px 0;
+    }
+}
+
+/* 16. Reduce animaciones para usuarios que lo prefieren */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
+
+
+
+/* Logotipo en la barra superior */
+.nombre-sistema {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-barra {
+    width: 40px;
+    height: 40px;
+    padding: 3px;
+    object-fit: contain;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+}
+
+
+/* Etiquetas visuales para los estados */
+.estado {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.estado-pendiente {
+    color: #8A5A00;
+    background-color: #FFF3CD;
+}
+
+.estado-analisis {
+    color: #245A91;
+    background-color: #EAF2FA;
+}
+
+.estado-validado {
+    color: #176B48;
+    background-color: #E5F5EC;
+}
+
+.estado-revision {
+    color: #B42318;
+    background-color: #FDECEC;
+}
+
+
+
+/* =====================================================
+   BIOPULSE AI - NUEVO INICIO DE SESIÓN
+   ===================================================== */
+
+/* 1. Variables de color */
+.pagina-login {
+    --azul-profundo: #122B50;
+    --azul-biopulse: #1768D2;
+    --azul-brillante: #368CFF;
+    --azul-suave: #E6EEFC;
+    --texto-login: #263B5B;
+    --texto-secundario: #637895;
+    --blanco: #FFFFFF;
+
+    min-height: 100vh;
+    margin: 0;
+    position: relative;
+    isolation: isolate;
+    overflow-x: hidden;
+    color: var(--texto-login);
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    background:
+        radial-gradient(
+            ellipse at 15% 12%,
+            rgba(255, 255, 255, 0.98) 0%,
+            transparent 35%
+        ),
+        radial-gradient(
+            ellipse at 85% 82%,
+            rgba(157, 192, 255, 0.5) 0%,
+            transparent 34%
+        ),
+        linear-gradient(135deg, #E9F0FF 0%, #DDE8FA 48%, #F5F8FF 100%);
+}
+
+/* 2. Fondo decorativo inspirado en ciencia y microbiología */
+.fondo-cientifico {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+/* Círculos grandes con luz y profundidad */
+.orbita {
+    position: absolute;
+    display: block;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.95);
+
+    background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.42),
+        rgba(115, 163, 255, 0.12)
+    );
+
+    box-shadow:
+        10px 12px 32px rgba(59, 112, 211, 0.10),
+        inset 4px 4px 12px rgba(255, 255, 255, 0.90),
+        inset -4px -5px 15px rgba(108, 153, 235, 0.14);
+}
+
+.orbita-1 {
+    width: 360px;
+    height: 360px;
+    top: -190px;
+    left: -130px;
+}
+
+.orbita-2 {
+    width: 260px;
+    height: 260px;
+    right: -120px;
+    top: 18%;
+}
+
+.orbita-3 {
+    width: 310px;
+    height: 310px;
+    bottom: -190px;
+    left: -95px;
+}
+
+/* Pequeños puntos luminosos */
+.particula {
+    position: absolute;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #FFFFFF;
+
+    box-shadow:
+        0 0 8px rgba(255, 255, 255, 0.95),
+        0 0 20px rgba(54, 140, 255, 0.65);
+}
+
+.particula-1 {
+    top: 24%;
+    left: 15%;
+}
+
+.particula-2 {
+    top: 70%;
+    right: 14%;
+    width: 12px;
+    height: 12px;
+}
+
+.particula-3 {
+    top: 13%;
+    right: 24%;
+    width: 6px;
+    height: 6px;
+}
+
+/* 3. Selector de idioma */
+.pagina-login .idioma {
+    position: absolute;
+    z-index: 2;
+    top: 24px;
+    right: 30px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 9px 12px 9px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    border-radius: 16px;
+
+    background: rgba(255, 255, 255, 0.52);
+    box-shadow:
+        5px 6px 15px rgba(60, 101, 177, 0.10),
+        inset 1px 1px 3px rgba(255, 255, 255, 0.95);
+
+    backdrop-filter: blur(12px);
+}
+
+.pagina-login .idioma label {
+    margin: 0;
+    color: var(--texto-secundario);
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.pagina-login .idioma select {
+    max-width: 145px;
+    padding: 8px 25px 8px 10px;
+    border: 1px solid rgba(120, 151, 204, 0.30);
+    border-radius: 9px;
+    background-color: rgba(255, 255, 255, 0.78);
+    color: var(--azul-profundo);
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* 4. Centrar la tarjeta */
+.pagina-login .login-container {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 100vh;
+    padding: 90px 22px 35px;
+}
+
+/* 5. Tarjeta principal con efecto de relieve */
+.pagina-login .login-box {
+    position: relative;
+    width: 100%;
+    max-width: 455px;
+    padding: 34px 38px 24px;
+
+    border: 1px solid rgba(255, 255, 255, 0.96);
+    border-radius: 28px;
+    text-align: center;
+
+    background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.88),
+        rgba(237, 244, 255, 0.74)
+    );
+
+    box-shadow:
+        18px 22px 50px rgba(66, 104, 171, 0.17),
+        -10px -10px 30px rgba(255, 255, 255, 0.88),
+        inset 1px 1px 2px rgba(255, 255, 255, 1);
+
+    backdrop-filter: blur(18px);
+}
+
+/* Reflejo superior de la tarjeta */
+.pagina-login .login-box::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 12%;
+    width: 76%;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 1),
+        transparent
+    );
+}
+
+/* 6. Marco luminoso del logotipo */
+.pagina-login .logo-marco {
+    width: 112px;
+    height: 112px;
+    margin: 0 auto 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(255, 255, 255, 0.98);
+    border-radius: 30px;
+
+    background: linear-gradient(
+        145deg,
+        #F9FBFF,
+        #DFE9FC
+    );
+
+    box-shadow:
+        9px 11px 24px rgba(67, 111, 196, 0.17),
+        -7px -7px 19px rgba(255, 255, 255, 0.98),
+        inset 2px 2px 6px rgba(255, 255, 255, 0.95),
+        inset -2px -2px 6px rgba(122, 157, 220, 0.10);
+}
+
+/* El archivo del logo se conserva.
+   Las sombras simulan volumen e iluminación. */
+.pagina-login .logo {
+    display: block;
+    width: 76px;
+    height: 76px;
+    margin: 0;
+    object-fit: contain;
+
+    filter:
+        drop-shadow(0 5px 3px rgba(26, 72, 153, 0.18))
+        drop-shadow(0 0 8px rgba(79, 145, 255, 0.12));
+}
+
+/* 7. Nombre y subtítulo: distancias más cortas */
+.pagina-login .identidad {
+    margin: 0 auto;
+}
+
+.pagina-login h1 {
+    margin: 0 0 7px;
+    color: var(--azul-profundo);
+    font-size: clamp(27px, 5vw, 34px);
+    font-weight: 750;
+    line-height: 1.15;
+    letter-spacing: -0.8px;
+}
+
+.pagina-login .subtitulo {
+    max-width: 320px;
+    margin: 0 auto;
+    color: var(--texto-secundario);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* 8. Separador decorativo */
+.pagina-login .separador-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    max-width: 230px;
+    margin: 20px auto 16px;
+}
+
+.pagina-login .separador-visual span:not(.separador-punto) {
+    height: 1px;
+    flex: 1;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(73, 120, 198, 0.55)
+    );
+}
+
+.pagina-login .separador-visual span:last-child {
+    transform: rotate(180deg);
+}
+
+.pagina-login .separador-punto {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--azul-biopulse);
+    box-shadow: 0 0 9px rgba(23, 104, 210, 0.45);
+}
+
+.pagina-login .texto-bienvenida {
+    margin: 0 0 22px;
+    color: var(--texto-secundario);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* 9. Campos de usuario y contraseña */
+.pagina-login .campo-login {
+    margin-bottom: 16px;
+    text-align: left;
+}
+
+.pagina-login .campo-login label {
+    display: block;
+    margin: 0 0 7px 3px;
+    color: var(--texto-login);
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.pagina-login .campo-login input {
+    display: block;
+    width: 100%;
+    min-height: 49px;
+    margin: 0;
+    padding: 13px 16px;
+
+    border: 1px solid rgba(255, 255, 255, 0.95);
+    border-radius: 13px;
+    outline: none;
+
+    background: linear-gradient(145deg, #E5EDFB, #F5F8FF);
+    color: var(--azul-profundo);
+    font-family: inherit;
+    font-size: 14px;
+
+    box-shadow:
+        inset 4px 4px 9px rgba(100, 133, 188, 0.12),
+        inset -4px -4px 9px rgba(255, 255, 255, 0.96);
+
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.pagina-login .campo-login input::placeholder {
+    color: #8394B0;
+}
+
+.pagina-login .campo-login input:focus {
+    border-color: rgba(54, 140, 255, 0.65);
+
+    box-shadow:
+        inset 2px 2px 5px rgba(100, 133, 188, 0.08),
+        0 0 0 3px rgba(54, 140, 255, 0.12);
+}
+
+/* 10. Recordarme y recuperar contraseña */
+.pagina-login .opciones-login {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    margin: 4px 0 22px;
+}
+
+.pagina-login .recordar-opcion {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: var(--texto-secundario);
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.pagina-login .recordar-opcion input {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: var(--azul-biopulse);
+}
+
+.pagina-login .enlace {
+    display: inline-block;
+    margin: 0;
+    color: var(--azul-biopulse);
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.pagina-login .enlace:hover {
+    color: var(--azul-profundo);
+    text-decoration: underline;
+}
+
+/* 11. Botón principal luminoso */
+.pagina-login #botonLogin {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    width: 100%;
+    min-height: 54px;
+    height: auto;
+    padding: 10px 16px;
+
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    border-radius: 17px;
+
+    background: linear-gradient(
+        110deg,
+        #2585F5,
+        #1658D4 70%,
+        #3158E8
+    );
+
+    color: var(--blanco);
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+
+    box-shadow:
+        0 9px 19px rgba(27, 91, 210, 0.28),
+        inset 1px 1px 2px rgba(255, 255, 255, 0.50);
+
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.pagina-login #botonLogin:hover {
+    background: linear-gradient(
+        110deg,
+        #328EFA,
+        #1C63DF 70%,
+        #4168F0
+    );
+
+    box-shadow:
+        0 12px 24px rgba(27, 91, 210, 0.34),
+        inset 1px 1px 2px rgba(255, 255, 255, 0.60);
+
+    transform: translateY(-1px);
+}
+
+.pagina-login #botonLogin:active {
+    transform: translateY(1px);
+}
+
+.pagina-login .flecha-login {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 29px;
+    height: 29px;
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.19);
+    font-size: 22px;
+    line-height: 1;
+}
+
+/* 12. Mensajes del formulario */
+.pagina-login #mensaje {
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.pagina-login #mensaje:not(:empty) {
+    margin-top: 15px;
+}
+
+/* 13. Pie de la tarjeta */
+.pagina-login .pie-login {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(119, 151, 204, 0.22);
+
+    color: #7184A3;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    line-height: 1.6;
+}
+
+.pagina-login .indicador-pulso {
+    width: 7px;
+    height: 7px;
+    flex: 0 0 7px;
+    border-radius: 50%;
+    background: #28A875;
+    box-shadow: 0 0 8px rgba(40, 168, 117, 0.40);
+}
+
+.pagina-login .aviso-demo {
+    margin: 10px 0 0;
+    color: #8796AD;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+/* 14. Adaptación a móviles */
+@media (max-width: 520px) {
+    .pagina-login .idioma {
+        top: 14px;
+        right: 14px;
+        left: 14px;
+        justify-content: space-between;
+        gap: 8px;
+        padding: 8px 10px;
+    }
+
+    .pagina-login .idioma select {
+        max-width: 155px;
+    }
+
+    .pagina-login .login-container {
+        align-items: flex-start;
+        min-height: 100vh;
+        padding: 88px 14px 24px;
+    }
+
+    .pagina-login .login-box {
+        max-width: 430px;
+        padding: 28px 22px 20px;
+        border-radius: 23px;
+    }
+
+    .pagina-login .logo-marco {
+        width: 94px;
+        height: 94px;
+        margin-bottom: 13px;
+        border-radius: 25px;
+    }
+
+    .pagina-login .logo {
+        width: 65px;
+        height: 65px;
+    }
+
+    .pagina-login .separador-visual {
+        margin-top: 16px;
+        margin-bottom: 13px;
+    }
+
+    .pagina-login .texto-bienvenida {
+        margin-bottom: 18px;
+    }
+
+    .pagina-login .opciones-login {
+        align-items: flex-start;
+    }
+
+    .orbita-1 {
+        width: 250px;
+        height: 250px;
+        top: -130px;
+        left: -120px;
+    }
+
+    .orbita-2 {
+        width: 180px;
+        height: 180px;
+        right: -100px;
+    }
+}
+
+/* 15. Accesibilidad: respetar la preferencia de movimiento */
+@media (prefers-reduced-motion: reduce) {
+    .pagina-login *,
+    .pagina-login *::before,
+    .pagina-login *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+}

@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Estadísticas - BioPulse IA</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+
+<body>
+
+    <!-- BARRA SUPERIOR -->
+
+    <div class="barra-superior">
+
+        <div class="nombre-sistema">
+            <img
+             src="imagenes/logo-biopulse.png"
+             alt="Logotipo de BioPulse IA"
+             class="logo-barra"
+            >
+            <span>BioPulse IA </span> 
+        </div>
+
+
+        <div class="informacion-usuario">
+
+            <span>Administrador</span>
+
+            <span class="idioma-dashboard">
+                Español
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- CONTENEDOR PRINCIPAL -->
+
+    <div class="contenedor-dashboard">
+
+
+        <!-- MENÚ LATERAL -->
+
+        <aside class="menu-lateral">
+
+            <div class="menu-titulo">
+                Menú principal
+            </div>
+
+            <a href="dashboard.html"
+               class="menu-opcion">
+                Dashboard
+            </a>
+
+            <a href="muestras.html"
+               class="menu-opcion">
+                Muestras
+            </a>
+
+            <a href="resultados.html"
+               class="menu-opcion">
+                Resultados
+            </a>
+
+            <a href="historial.html"
+               class="menu-opcion">
+                Historial
+            </a>
+
+            <a href="trazabilidad.html"
+               class="menu-opcion">
+                Trazabilidad
+            </a>
+
+            <a href="reportes.html"
+               class="menu-opcion">
+                Reportes
+            </a>
+
+            <a href="estadisticas.html"
+               class="menu-opcion activa">
+                Estadísticas
+            </a>
+
+            <a href="validacion.html"
+               class="menu-opcion">
+                Validación
+            </a>
+
+            <a href="personal.html"
+               class="menu-opcion">
+                Personal autorizado
+            </a>
+
+            <a href="index.html"
+               class="menu-opcion cerrar-sesion">
+                Cerrar sesión
+            </a>
+
+        </aside>
+
+
+        <!-- CONTENIDO -->
+
+        <main class="contenido-dashboard">
+
+
+            <!-- ENCABEZADO -->
+
+            <section class="encabezado-dashboard">
+
+                <h1>
+                    Estadísticas microbiológicas
+                </h1>
+
+                <p>
+                    Consulta y análisis de indicadores relacionados
+                    con los resultados microbiológicos.
+                </p>
+
+            </section>
+
+
+            <!-- FORMULARIO DE CONSULTA -->
+
+            <section class="panel-dashboard">
+
+                <h2>
+                    Período de consulta
+                </h2>
+
+                <form id="formularioEstadistica">
+
+                    <div class="grupo-formulario">
+
+                        <label for="fechaInicioEstadistica">
+                            Fecha inicial
+                        </label>
+
+                        <input
+                            type="date"
+                            id="fechaInicioEstadistica">
+
+                    </div>
+
+
+                    <div class="grupo-formulario">
+
+                        <label for="fechaFinEstadistica">
+                            Fecha final
+                        </label>
+
+                        <input
+                            type="date"
+                            id="fechaFinEstadistica">
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="boton-principal">
+
+                        Consultar estadísticas
+
+                    </button>
+
+                    <p id="mensajeEstadistica"></p>
+
+                </form>
+
+            </section>
+
+
+            <!-- INDICADORES -->
+
+            <section class="panel-dashboard">
+
+                <h2>
+                    Indicadores principales
+                </h2>
+
+                <div class="resumen-estadisticas">
+
+
+                    <div class="tarjeta-estadistica">
+
+                        <h3>
+                            Total de muestras
+                        </h3>
+
+                        <p class="numero-estadistica">
+                            128
+                        </p>
+
+                    </div>
+
+
+                    <div class="tarjeta-estadistica">
+
+                        <h3>
+                            Muestras analizadas
+                        </h3>
+
+                        <p class="numero-estadistica">
+                            119
+                        </p>
+
+                    </div>
+
+
+                    <div class="tarjeta-estadistica">
+
+                        <h3>
+                            Dentro de rango
+                        </h3>
+
+                        <p class="numero-estadistica">
+                            112
+                        </p>
+
+                    </div>
+
+
+                    <div class="tarjeta-estadistica">
+
+                        <h3>
+                            Fuera de rango
+                        </h3>
+
+                        <p class="numero-estadistica">
+                            7
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- GRÁFICO -->
+
+            <section class="panel-dashboard">
+
+                <h2>
+                    Resultados por análisis
+                </h2>
+
+                <div class="grafico-estadisticas">
+
+
+                    <div class="columna-grafico">
+
+                        <div
+                            class="barra-estadistica barra-estadistica-1">
+
+                            45
+
+                        </div>
+
+                        <span>
+                            Aerobios
+                        </span>
+
+                    </div>
+
+
+                    <div class="columna-grafico">
+
+                        <div
+                            class="barra-estadistica barra-estadistica-2">
+
+                            32
+
+                        </div>
+
+                        <span>
+                            Coliformes
+                        </span>
+
+                    </div>
+
+
+                    <div class="columna-grafico">
+
+                        <div
+                            class="barra-estadistica barra-estadistica-3">
+
+                            25
+
+                        </div>
+
+                        <span>
+                            E. coli
+                        </span>
+
+                    </div>
+
+
+                    <div class="columna-grafico">
+
+                        <div
+                            class="barra-estadistica barra-estadistica-4">
+
+                            18
+
+                        </div>
+
+                        <span>
+                            Mohos
+                        </span>
+
+                    </div>
+
+
+                    <div class="columna-grafico">
+
+                        <div
+                            class="barra-estadistica barra-estadistica-5">
+
+                            8
+
+                        </div>
+
+                        <span>
+                            Salmonella
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <p class="texto-grafico">
+                    Cantidad de resultados registrados por tipo de análisis.
+                </p>
+
+            </section>
+
+
+            <!-- TABLA -->
+
+            <section class="panel-dashboard">
+
+                <h2>
+                    Resumen de resultados
+                </h2>
+
+                <table class="tabla-estadisticas">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                Análisis
+                            </th>
+
+                            <th>
+                                Resultados
+                            </th>
+
+                            <th>
+                                Dentro de rango
+                            </th>
+
+                            <th>
+                                Fuera de rango
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>
+                                Aerobios mesófilos
+                            </td>
+
+                            <td>
+                                45
+                            </td>
+
+                            <td>
+                                42
+                            </td>
+
+                            <td>
+                                3
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                Coliformes totales
+                            </td>
+
+                            <td>
+                                32
+                            </td>
+
+                            <td>
+                                30
+                            </td>
+
+                            <td>
+                                2
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                Escherichia coli
+                            </td>
+
+                            <td>
+                                25
+                            </td>
+
+                            <td>
+                                23
+                            </td>
+
+                            <td>
+                                2
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                Mohos y levaduras
+                            </td>
+
+                            <td>
+                                18
+                            </td>
+
+                            <td>
+                                17
+                            </td>
+
+                            <td>
+                                1
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                Salmonella spp.
+                            </td>
+
+                            <td>
+                                8
+                            </td>
+
+                            <td>
+                                0
+                            </td>
+
+                            <td>
+                                0
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+
+        </main>
+
+    </div>
+
+
+    <script src="estadisticas.js"></script>
+
+</body>
+
+</html>

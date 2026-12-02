@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BioPulse AI - Dashboard</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+
+
+<body>
+
+    <!-- Barra superior -->
+
+    <header class="barra-superior">
+
+        <div class="nombre-sistema">
+            <img
+            src="imagenes/logo-biopulse.png"
+            alt="Logotipo de BioPulse AI"
+            class="logo-barra"
+            >
+            <span>BioPulse IA </span> 
+        </div>
+
+        <div class="informacion-usuario">
+
+            <span>Administrador</span>
+
+            <span class="idioma-dashboard">
+                Español
+            </span>
+
+        </div>
+
+    </header>
+
+
+    <!-- Contenedor principal -->
+
+    <div class="contenedor-dashboard">
+
+
+        <!-- Menú lateral -->
+
+        <aside class="menu-lateral">
+
+            <div class="menu-titulo">
+                Menú principal
+            </div>
+
+
+            <a href="dashboard.html" class="menu-opcion activa">
+                Dashboard
+            </a>
+
+
+            <a href="muestras.html" class="menu-opcion">
+                Muestras
+            </a>
+
+
+            <a href="resultados.html" class="menu-opcion">
+                Resultados
+            </a>
+
+
+            <a href="historial.html" class="menu-opcion">
+                Historial
+            </a>
+
+
+            <a href="trazabilidad.html" class="menu-opcion">
+                Trazabilidad
+            </a>
+
+
+            <a href="reportes.html" class="menu-opcion">
+                Reportes
+            </a>
+
+
+            <a href="estadisticas.html" class="menu-opcion">
+                Estadísticas
+            </a>
+
+
+            <a href="validacion.html" class="menu-opcion">
+                Validación
+            </a>
+
+
+            <a href="personal.html" class="menu-opcion">
+                Personal autorizado
+            </a>
+
+
+            <a href="index.html" class="menu-opcion cerrar-sesion">
+                Cerrar sesión
+            </a>
+
+        </aside>
+
+
+        <!-- Contenido principal -->
+
+        <main class="contenido-dashboard">
+
+
+            <section class="encabezado-dashboard">
+
+                <h1>
+                    Buenos días, Administrador
+                </h1>
+
+                <p>
+                    Resumen general del sistema
+                </p>
+
+            </section>
+
+
+            <!-- Tarjetas de indicadores -->
+
+            <section class="tarjetas">
+
+
+                <div class="tarjeta">
+
+                    <h3>
+                        Muestras
+                    </h3>
+
+                    <p class="numero">
+                        128
+                    </p>
+
+                    <p>
+                        Muestras registradas
+                    </p>
+
+                </div>
+
+
+                <div class="tarjeta">
+
+                    <h3>
+                        Resultados
+                    </h3>
+
+                    <p class="numero">
+                        246
+                    </p>
+
+                    <p>
+                        Resultados procesados
+                    </p>
+
+                </div>
+
+
+                <div class="tarjeta">
+
+                    <h3>
+                        Cumplimiento
+                    </h3>
+
+                    <p class="numero">
+                        98%
+                    </p>
+
+                    <p>
+                        Último periodo
+                    </p>
+
+                </div>
+
+
+                <div class="tarjeta">
+
+                    <h3>
+                        Alertas
+                    </h3>
+
+                    <p class="numero">
+                        7
+                    </p>
+
+                    <p>
+                        Requieren atención
+                    </p>
+
+                </div>
+
+
+            </section>
+
+
+            <!-- Secciones inferiores -->
+
+            <section class="paneles-dashboard">
+
+
+                <!-- Panel de tendencias -->
+
+                <div class="panel-dashboard">
+
+                    <h2>
+                        Tendencia de resultados
+                    </h2>
+
+                    <div class="grafico-simulacion">
+
+                        <div class="barra-grafico barra-1">
+                            65
+                        </div>
+
+                        <div class="barra-grafico barra-2">
+                            78
+                        </div>
+
+                        <div class="barra-grafico barra-3">
+                            72
+                        </div>
+
+                        <div class="barra-grafico barra-4">
+                            90
+                        </div>
+
+                        <div class="barra-grafico barra-5">
+                            85
+                        </div>
+
+                    </div>
+
+                    <p class="texto-grafico">
+                        Resultados registrados durante el periodo.
+                    </p>
+
+                </div>
+
+
+                <!-- Panel de alertas -->
+
+                <div class="panel-dashboard">
+
+                    <h2>
+                        Alertas recientes
+                    </h2>
+
+
+                    <div class="alerta alerta-roja">
+
+                        <strong>
+                            Resultado fuera de rango
+                        </strong>
+
+                        <p>
+                            Muestra M-2026-0015 requiere revisión.
+                        </p>
+
+                    </div>
+
+
+                    <div class="alerta alerta-amarilla">
+
+                        <strong>
+                            Resultado pendiente
+                        </strong>
+
+                        <p>
+                            Muestra M-2026-0018 requiere validación.
+                        </p>
+
+                    </div>
+
+
+                    <div class="alerta alerta-amarilla">
+
+                        <strong>
+                            Análisis próximo a vencer
+                        </strong>
+
+                        <p>
+                            Muestra M-2026-0021.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </section>
+
+
+        </main>
+
+    </div>
+
+
+</body>
+
+</html>

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BioPulse IA - Muestras</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+
+
+<body>
+
+    <header class="barra-superior">
+
+        <div class="nombre-sistema">
+            <img
+             src="imagenes/logo-biopulse.png"
+             alt="Logotipo de BioPulse AI"
+             class="logo-barra"
+            >
+            <span>BioPulse AI </span> 
+        </div>
+
+        <div class="informacion-usuario">
+
+            <span>Administrador</span>
+
+            <span class="idioma-dashboard">
+                Español
+            </span>
+
+        </div>
+
+    </header>
+
+
+    <div class="contenedor-dashboard">
+
+
+        <aside class="menu-lateral">
+
+            <div class="menu-titulo">
+                Menú principal
+            </div>
+
+
+            <a href="dashboard.html" class="menu-opcion">
+                Dashboard
+            </a>
+
+
+            <a href="muestras.html" class="menu-opcion activa">
+                Muestras
+            </a>
+
+
+            <a href="resultados.html" class="menu-opcion">
+                Resultados
+            </a>
+
+
+            <a href="historial.html" class="menu-opcion">
+                Historial
+            </a>
+
+
+            <a href="trazabilidad.html" class="menu-opcion">
+                Trazabilidad
+            </a>
+
+
+            <a href="reportes.html" class="menu-opcion">
+                Reportes
+            </a>
+
+
+            <a href="estadisticas.html" class="menu-opcion">
+                Estadísticas
+            </a>
+
+
+            <a href="validacion.html" class="menu-opcion">
+                Validación
+            </a>
+
+
+            <a href="personal.html" class="menu-opcion">
+                Personal autorizado
+            </a>
+
+
+            <a href="index.html" class="menu-opcion cerrar-sesion">
+                Cerrar sesión
+            </a>
+
+        </aside>
+
+
+        <main class="contenido-dashboard">
+
+
+            <section class="encabezado-dashboard">
+
+                <h1>
+                    Gestión de muestras
+                </h1>
+
+                <p>
+                    Registro y consulta de muestras microbiológicas.
+                </p>
+
+            </section>
+
+
+            <section class="panel-dashboard">
+
+                <div class="encabezado-panel">
+
+                    <h2>
+                        Registrar nueva muestra
+                    </h2>
+
+                </div>
+
+
+                <form id="formularioMuestra">
+
+
+                    <div class="grupo-formulario">
+
+                        <label for="codigoMuestra">
+                            Código de muestra
+                        </label>
+
+                        <input
+                            type="text"
+                            id="codigoMuestra"
+                            placeholder="Ej. M-2026-0022"
+                        >
+
+                    </div>
+
+
+                    <div class="grupo-formulario">
+
+                        <label for="producto">
+                            Producto
+                        </label>
+
+                        <input
+                            type="text"
+                            id="producto"
+                            placeholder="Ingrese el producto"
+                        >
+
+                    </div>
+
+
+                    <div class="grupo-formulario">
+
+                        <label for="tipoMuestra">
+                            Tipo de muestra
+                        </label>
+
+                        <select id="tipoMuestra">
+
+                            <option value="">
+                                Seleccione una opción
+                            </option>
+
+                            <option value="materia-prima">
+                                Materia prima
+                            </option>
+
+                            <option value="producto-proceso">
+                                Producto en proceso
+                            </option>
+
+                            <option value="producto-terminado">
+                                Producto terminado
+                            </option>
+
+                            <option value="agua">
+                                Agua
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="grupo-formulario">
+
+                        <label for="fechaMuestra">
+                            Fecha de recepción
+                        </label>
+
+                        <input
+                            type="date"
+                            id="fechaMuestra"
+                        >
+
+                    </div>
+
+
+                    <button type="submit" class="boton-principal">
+
+                        Registrar muestra
+
+                    </button>
+
+
+                    <p id="mensajeMuestra"></p>
+
+
+                </form>
+
+            </section>
+
+
+            <section class="panel-dashboard">
+
+                <h2>
+                    Muestras registradas
+                </h2>
+
+
+                <table class="tabla-muestras">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                Código
+                            </th>
+
+                            <th>
+                                Producto
+                            </th>
+
+                            <th>
+                                Tipo de muestra
+                            </th>
+
+                            <th>
+                                Fecha
+                            </th>
+
+                            <th>
+                                Estado
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>
+                                M-2026-0015
+                            </td>
+
+                            <td>
+                                Leche pasteurizada
+                            </td>
+
+                            <td>
+                                Producto terminado
+                            </td>
+
+                            <td>
+                                03/09/2026
+                            </td>
+
+                            <td>
+                                <span class="estado estado-pendiente">Pendiente</span>
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                M-2026-0016
+                            </td>
+
+                            <td>
+                                Queso fresco
+                            </td>
+
+                            <td>
+                                Producto terminado
+                            </td>
+
+                            <td>
+                                04/09/2026
+                            </td>
+
+                            <td>
+                                <span class="estado estado-analisis">En análisis</span>
+                            </td>
+
+                        </tr>
+
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+
+        </main>
+
+    </div>
+    
+    <script src="muestras.js"></script>
+
+</body>
+
+</html>

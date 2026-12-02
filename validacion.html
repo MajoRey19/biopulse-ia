@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Validación - BioPulse IA</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+
+<body>
+
+    <!-- BARRA SUPERIOR -->
+
+    <div class="barra-superior">
+
+        <div class="nombre-sistema">
+            <img
+             src="imagenes/logo-biopulse.png"
+             alt="Logotipo de BioPulse IA"
+             class="logo-barra"
+            >
+            <span>BioPulse IA </span> 
+        </div>
+
+
+        <div class="informacion-usuario">
+
+            <span>Supervisor de calidad</span>
+
+            <span class="idioma-dashboard">
+                Español
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- CONTENEDOR PRINCIPAL -->
+
+    <div class="contenedor-dashboard">
+
+
+        <!-- MENÚ LATERAL -->
+
+        <aside class="menu-lateral">
+
+            <div class="menu-titulo">
+                Menú principal
+            </div>
+
+
+            <a href="dashboard.html"
+               class="menu-opcion">
+                Dashboard
+            </a>
+
+
+            <a href="muestras.html"
+               class="menu-opcion">
+                Muestras
+            </a>
+
+
+            <a href="resultados.html"
+               class="menu-opcion">
+                Resultados
+            </a>
+
+
+            <a href="historial.html"
+               class="menu-opcion">
+                Historial
+            </a>
+
+
+            <a href="trazabilidad.html"
+               class="menu-opcion">
+                Trazabilidad
+            </a>
+
+
+            <a href="reportes.html"
+               class="menu-opcion">
+                Reportes
+            </a>
+
+
+            <a href="estadisticas.html"
+               class="menu-opcion">
+                Estadísticas
+            </a>
+
+
+            <a href="validacion.html"
+               class="menu-opcion activa">
+                Validación
+            </a>
+
+
+            <a href="personal.html"
+               class="menu-opcion">
+                Personal autorizado
+            </a>
+
+
+            <a href="index.html"
+               class="menu-opcion cerrar-sesion">
+                Cerrar sesión
+            </a>
+
+        </aside>
+
+
+        <!-- CONTENIDO -->
+
+        <main class="contenido-dashboard">
+
+
+            <!-- ENCABEZADO -->
+
+            <section class="encabezado-dashboard">
+
+                <h1>
+                    Validación de resultados
+                </h1>
+
+                <p>
+                    Revisión y validación de resultados microbiológicos
+                    antes de su aprobación.
+                </p>
+
+            </section>
+
+
+            <!-- INFORMACIÓN -->
+
+            <section class="panel-dashboard">
+
+                <h2>
+                    Resultados pendientes de validación
+                </h2>
+
+                <p class="texto-validacion">
+
+                    Los resultados deben ser revisados por el personal
+                    autorizado antes de ser validados.
+
+                </p>
+
+
+                <!-- RESULTADO 1 -->
+
+                <div class="resultado-validacion">
+
+                    <div class="informacion-resultado">
+
+                        <h3>
+                            Muestra M-2026-0018
+                        </h3>
+
+                        <p>
+                            <strong>Producto:</strong>
+                            Yogur
+                        </p>
+
+                        <p>
+                            <strong>Análisis:</strong>
+                            Escherichia coli
+                        </p>
+
+                        <p>
+                            <strong>Resultado:</strong>
+                            5 UFC/g
+                        </p>
+
+                        <p>
+                            <strong>Límite permitido:</strong>
+                            10 UFC/g
+                        </p>
+
+                        <p>
+                            <strong>Fecha:</strong>
+                            05/09/2026
+                        </p>
+
+                    </div>
+
+
+                    <div class="acciones-validacion">
+
+                        <button
+                            type="button"
+                            class="boton-validar"
+                            onclick="validarResultado('M-2026-0018')">
+
+                            Validar resultado
+
+                        </button>
+
+
+                        <button
+                            type="button"
+                            class="boton-revision"
+                            onclick="revisarResultado('M-2026-0018')">
+
+                            Requiere revisión
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RESULTADO 2 -->
+
+                <div class="resultado-validacion">
+
+                    <div class="informacion-resultado">
+
+                        <h3>
+                            Muestra M-2026-0020
+                        </h3>
+
+                        <p>
+                            <strong>Producto:</strong>
+                            Queso fresco
+                        </p>
+
+                        <p>
+                            <strong>Análisis:</strong>
+                            Coliformes totales
+                        </p>
+
+                        <p>
+                            <strong>Resultado:</strong>
+                            120 UFC/g
+                        </p>
+
+                        <p>
+                            <strong>Límite permitido:</strong>
+                            100 UFC/g
+                        </p>
+
+                        <p>
+                            <strong>Fecha:</strong>
+                            05/09/2026
+                        </p>
+
+                    </div>
+
+
+                    <div class="acciones-validacion">
+
+                        <button
+                            type="button"
+                            class="boton-validar"
+                            onclick="validarResultado('M-2026-0020')">
+
+                            Validar resultado
+
+                        </button>
+
+
+                        <button
+                            type="button"
+                            class="boton-revision"
+                            onclick="revisarResultado('M-2026-0020')">
+
+                            Requiere revisión
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <p id="mensajeValidacion"></p>
+
+            </section>
+
+
+            <!-- HISTORIAL DE VALIDACIONES -->
+
+            <section class="panel-dashboard">
+
+                <h2>
+                    Últimas validaciones
+                </h2>
+
+
+                <table class="tabla-validacion">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                Muestra
+                            </th>
+
+                            <th>
+                                Análisis
+                            </th>
+
+                            <th>
+                                Resultado
+                            </th>
+
+                            <th>
+                                Responsable
+                            </th>
+
+                            <th>
+                                Estado
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>
+                                M-2026-0015
+                            </td>
+
+                            <td>
+                                Coliformes totales
+                            </td>
+
+                            <td>
+                                25 UFC/g
+                            </td>
+
+                            <td>
+                                Supervisor
+                            </td>
+
+                            <td>
+                                Validado
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                M-2026-0016
+                            </td>
+
+                            <td>
+                                Aerobios mesófilos
+                            </td>
+
+                            <td>
+                                150 UFC/g
+                            </td>
+
+                            <td>
+                                Supervisor
+                            </td>
+
+                            <td>
+                                Requiere revisión
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+
+        </main>
+
+    </div>
+
+
+    <script src="validacion.js"></script>
+
+</body>
+
+</html>

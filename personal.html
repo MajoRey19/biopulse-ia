@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Personal autorizado - BioPulse IA</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+
+<body>
+
+    <!-- BARRA SUPERIOR -->
+
+    <div class="barra-superior">
+
+        <div class="nombre-sistema">
+            <img
+             src="imagenes/logo-biopulse.png"
+             alt="Logotipo de BioPulse IA"
+             class="logo-barra"
+            >
+            <span>BioPulse IA </span> 
+        </div>
+
+
+        <div class="informacion-usuario">
+
+            <span>Administrador</span>
+
+            <span class="idioma-dashboard">
+                Español
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- CONTENEDOR PRINCIPAL -->
+
+    <div class="contenedor-dashboard">
+
+
+        <!-- MENÚ LATERAL -->
+
+        <aside class="menu-lateral">
+
+            <div class="menu-titulo">
+                Menú principal
+            </div>
+
+
+            <a href="dashboard.html"
+               class="menu-opcion">
+                Dashboard
+            </a>
+
+
+            <a href="muestras.html"
+               class="menu-opcion">
+                Muestras
+            </a>
+
+
+            <a href="resultados.html"
+               class="menu-opcion">
+                Resultados
+            </a>
+
+
+            <a href="historial.html"
+               class="menu-opcion">
+                Historial
+            </a>
+
+
+            <a href="trazabilidad.html"
+               class="menu-opcion">
+                Trazabilidad
+            </a>
+
+
+            <a href="reportes.html"
+               class="menu-opcion">
+                Reportes
+            </a>
+
+
+            <a href="estadisticas.html"
+               class="menu-opcion">
+                Estadísticas
+            </a>
+
+
+            <a href="validacion.html"
+               class="menu-opcion">
+                Validación
+            </a>
+
+
+            <a href="personal.html"
+               class="menu-opcion activa">
+                Personal autorizado
+            </a>
+
+
+            <a href="index.html"
+               class="menu-opcion cerrar-sesion">
+                Cerrar sesión
+            </a>
+
+        </aside>
+
+
+        <!-- CONTENIDO -->
+
+        <main class="contenido-dashboard">
+
+
+            <!-- ENCABEZADO -->
+
+            <section class="encabezado-dashboard">
+
+                <h1>
+                    Personal autorizado
+                </h1>
+
+                <p>
+                    Gestión del personal autorizado para acceder
+                    al sistema BioPulse AI.
+                </p>
+
+            </section>
+
+
+            <!-- REGISTRO DE PERSONAL -->
+
+            <section class="panel-dashboard">
+
+                <h2>
+                    Registrar personal autorizado
+                </h2>
+
+
+                <form id="formularioPersonal">
+
+
+                    <div class="grupo-formulario">
+
+                        <label for="nombrePersonal">
+                            Nombre completo
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nombrePersonal"
+                            placeholder="Ingrese el nombre completo">
+
+                    </div>
+
+
+                    <div class="grupo-formulario">
+
+                        <label for="correoPersonal">
+                            Correo electrónico
+                        </label>
+
+                        <input
+                            type="email"
+                            id="correoPersonal"
+                            placeholder="Ingrese el correo electrónico">
+
+                    </div>
+
+
+                    <div class="grupo-formulario">
+
+                        <label for="rolPersonal">
+                            Rol
+                        </label>
+
+                        <select id="rolPersonal">
+
+                            <option value="">
+                                Seleccione un rol
+                            </option>
+
+                            <option value="Administrador">
+                                Administrador
+                            </option>
+
+                            <option value="Analista de laboratorio">
+                                Analista de laboratorio
+                            </option>
+
+                            <option value="Supervisor de calidad">
+                                Supervisor de calidad
+                            </option>
+
+                            <option value="Visualizador">
+                                Visualizador
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="boton-principal">
+
+                        Registrar personal
+
+                    </button>
+
+
+                    <p id="mensajePersonal"></p>
+
+                </form>
+
+            </section>
+
+
+            <!-- PERSONAL REGISTRADO -->
+
+            <section class="panel-dashboard">
+
+                <h2>
+                    Personal autorizado registrado
+                </h2>
+
+
+                <table class="tabla-personal">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                Nombre
+                            </th>
+
+                            <th>
+                                Correo electrónico
+                            </th>
+
+                            <th>
+                                Rol
+                            </th>
+
+                            <th>
+                                Estado
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>
+                                Laura Gómez
+                            </td>
+
+                            <td>
+                                laura.gomez@empresa.com
+                            </td>
+
+                            <td>
+                                Supervisor de calidad
+                            </td>
+
+                            <td>
+                                Activo
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                Carlos Rodríguez
+                            </td>
+
+                            <td>
+                                carlos.rodriguez@empresa.com
+                            </td>
+
+                            <td>
+                                Analista de laboratorio
+                            </td>
+
+                            <td>
+                                Activo
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                Ana Martínez
+                            </td>
+
+                            <td>
+                                ana.martinez@empresa.com
+                            </td>
+
+                            <td>
+                                Visualizador
+                            </td>
+
+                            <td>
+                                Activo
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+
+        </main>
+
+    </div>
+
+
+    <script src="personal.js"></script>
+
+</body>
+
+</html>

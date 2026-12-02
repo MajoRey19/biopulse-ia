@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Resultados microbiológicos - BioPulse IA</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+
+<body>
+
+    <!-- BARRA SUPERIOR -->
+
+    <header class="barra-superior">
+
+        <div class="nombre-sistema">
+            <img
+             src="imagenes/logo-biopulse.png"
+             alt="Logotipo de BioPulse IA"
+             class="logo-barra"
+            >
+            <span>BioPulse IA </span> 
+        </div>
+
+
+        <div class="informacion-usuario">
+
+            <span>Administrador</span>
+
+            <span class="idioma-dashboard">
+                Español
+            </span>
+
+        </div>
+
+    </header>
+
+
+    <!-- CONTENEDOR PRINCIPAL -->
+
+    <div class="contenedor-dashboard">
+
+
+        <!-- MENÚ LATERAL -->
+
+        <aside class="menu-lateral">
+
+            <div class="menu-titulo">
+                Menú principal
+            </div>
+
+            <a href="dashboard.html" class="menu-opcion">
+                Dashboard
+            </a>
+
+            <a href="muestras.html" class="menu-opcion">
+                Muestras
+            </a>
+
+            <a href="resultados.html" class="menu-opcion activa">
+                Resultados
+            </a>
+
+            <a href="historial.html" class="menu-opcion">
+                Historial
+            </a>
+
+            <a href="trazabilidad.html" class="menu-opcion">
+                Trazabilidad
+            </a>
+
+            <a href="reportes.html" class="menu-opcion">
+                Reportes
+            </a>
+
+            <a href="estadisticas.html" class="menu-opcion">
+                Estadísticas
+            </a>
+
+            <a href="validacion.html" class="menu-opcion">
+                Validación
+            </a>
+
+            <a href="personal.html" class="menu-opcion">
+                Personal autorizado
+            </a>
+
+            <a href="index.html" class="menu-opcion cerrar-sesion">
+                Cerrar sesión
+            </a>
+
+        </aside>
+
+
+        <!-- CONTENIDO -->
+
+        <main class="contenido-dashboard">
+
+
+            <div class="encabezado-dashboard">
+
+                <h1>
+                    Resultados microbiológicos
+                </h1>
+
+                <p>
+                    Registro y consulta de resultados de análisis microbiológicos.
+                </p>
+
+            </div>
+
+
+            <!-- FORMULARIO -->
+
+            <section class="panel-dashboard">
+
+                <h2>
+                    Registrar resultado
+                </h2>
+
+
+                <form id="formularioResultado">
+
+
+                    <div class="grupo-formulario">
+
+                        <label for="codigoResultado">
+                            Código de muestra
+                        </label>
+
+                        <input
+                            type="text"
+                            id="codigoResultado"
+                            placeholder="Ejemplo: M-2026-0015"
+                        >
+
+                    </div>
+
+
+                    <div class="grupo-formulario">
+
+                        <label for="analisis">
+                            Análisis microbiológico
+                        </label>
+
+                        <select id="analisis">
+
+                            <option value="">
+                                Seleccione un análisis
+                            </option>
+
+                            <option value="Recuento de aerobios mesófilos">
+                                Recuento de aerobios mesófilos
+                            </option>
+
+                            <option value="Coliformes totales">
+                                Coliformes totales
+                            </option>
+
+                            <option value="Escherichia coli">
+                                Escherichia coli
+                            </option>
+
+                            <option value="Salmonella spp.">
+                                Salmonella spp.
+                            </option>
+
+                            <option value="Mohos y levaduras">
+                                Mohos y levaduras
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="grupo-formulario">
+
+                        <label for="resultado">
+                            Resultado
+                        </label>
+
+                        <input
+                            type="number"
+                            id="resultado"
+                            placeholder="Ingrese el valor obtenido"
+                        >
+
+                    </div>
+
+
+                    <div class="grupo-formulario">
+
+                        <label for="unidad">
+                            Unidad
+                        </label>
+
+                        <select id="unidad">
+
+                            <option value="">
+                                Seleccione una unidad
+                            </option>
+
+                            <option value="UFC/g">
+                                UFC/g
+                            </option>
+
+                            <option value="UFC/mL">
+                                UFC/mL
+                            </option>
+
+                            <option value="Ausencia/Presencia">
+                                Ausencia/Presencia
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="grupo-formulario">
+
+                        <label for="limite">
+                            Límite permitido
+                        </label>
+
+                        <input
+                            type="number"
+                            id="limite"
+                            placeholder="Ingrese el límite permitido"
+                        >
+
+                    </div>
+
+
+                    <div class="grupo-formulario">
+
+                        <label for="fechaResultado">
+                            Fecha del análisis
+                        </label>
+
+                        <input
+                            type="date"
+                            id="fechaResultado"
+                        >
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="boton-principal"
+                    >
+                        Registrar resultado
+                    </button>
+
+
+                    <div id="mensajeResultado"></div>
+
+
+                </form>
+
+            </section>
+
+
+            <!-- TABLA DE RESULTADOS -->
+
+            <section class="panel-dashboard">
+
+                <h2>
+                    Resultados registrados
+                </h2>
+
+
+                <table class="tabla-muestras">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                Muestra
+                            </th>
+
+                            <th>
+                                Análisis
+                            </th>
+
+                            <th>
+                                Resultado
+                            </th>
+
+                            <th>
+                                Unidad
+                            </th>
+
+                            <th>
+                                Límite
+                            </th>
+
+                            <th>
+                                Estado
+                            </th>
+
+                            <th>
+                                Fecha
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>
+                                M-2026-0015
+                            </td>
+
+                            <td>
+                                Coliformes totales
+                            </td>
+
+                            <td>
+                                25
+                            </td>
+
+                            <td>
+                                UFC/g
+                            </td>
+
+                            <td>
+                                100
+                            </td>
+
+                            <td>
+                                Dentro de rango
+                            </td>
+
+                            <td>
+                                03/09/2026
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                M-2026-0016
+                            </td>
+
+                            <td>
+                                Recuento de aerobios mesófilos
+                            </td>
+
+                            <td>
+                                150
+                            </td>
+
+                            <td>
+                                UFC/g
+                            </td>
+
+                            <td>
+                                100
+                            </td>
+
+                            <td>
+                                Fuera de rango
+                            </td>
+
+                            <td>
+                                04/09/2026
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                M-2026-0018
+                            </td>
+
+                            <td>
+                                Escherichia coli
+                            </td>
+
+                            <td>
+                                Pendiente
+                            </td>
+
+                            <td>
+                                UFC/g
+                            </td>
+
+                            <td>
+                                10
+                            </td>
+
+                            <td>
+                                Pendiente
+                            </td>
+
+                            <td>
+                                05/09/2026
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+
+            </section>
+
+
+        </main>
+
+    </div>
+
+
+    <script src="resultados.js"></script>
+
+</body>
+
+</html>

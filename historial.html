@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Historial - BioPulse IA</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+
+<body>
+
+
+    <!-- BARRA SUPERIOR -->
+
+    <header class="barra-superior">
+
+        <div class="nombre-sistema">
+            <img
+             src="imagenes/logo-biopulse.png"
+             alt="Logotipo de BioPulse IA"
+             class="logo-barra"
+            >
+            <span>BioPulse IA </span> 
+        </div>
+
+
+        <div class="informacion-usuario">
+
+            <span>Administrador</span>
+
+            <span class="idioma-dashboard">
+                Español
+            </span>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- CONTENEDOR -->
+
+    <div class="contenedor-dashboard">
+
+
+        <!-- MENÚ -->
+
+        <aside class="menu-lateral">
+
+            <div class="menu-titulo">
+                Menú principal
+            </div>
+
+
+            <a href="dashboard.html" class="menu-opcion">
+                Dashboard
+            </a>
+
+
+            <a href="muestras.html" class="menu-opcion">
+                Muestras
+            </a>
+
+
+            <a href="resultados.html" class="menu-opcion">
+                Resultados
+            </a>
+
+
+            <a href="historial.html" class="menu-opcion activa">
+                Historial
+            </a>
+
+
+            <a href="trazabilidad.html" class="menu-opcion">
+                Trazabilidad
+            </a>
+
+
+            <a href="reportes.html" class="menu-opcion">
+                Reportes
+            </a>
+
+
+            <a href="estadisticas.html" class="menu-opcion">
+                Estadísticas
+            </a>
+
+
+            <a href="validacion.html" class="menu-opcion">
+                Validación
+            </a>
+
+
+            <a href="personal.html" class="menu-opcion">
+                Personal autorizado
+            </a>
+
+
+            <a href="index.html" class="menu-opcion cerrar-sesion">
+                Cerrar sesión
+            </a>
+
+        </aside>
+
+
+
+        <!-- CONTENIDO -->
+
+        <main class="contenido-dashboard">
+
+
+            <div class="encabezado-dashboard">
+
+                <h1>
+                    Historial de muestras
+                </h1>
+
+                <p>
+                    Consulta del historial de registros y análisis microbiológicos.
+                </p>
+
+            </div>
+
+
+
+            <!-- BUSCAR -->
+
+            <section class="panel-dashboard">
+
+                <h2>
+                    Consultar historial
+                </h2>
+
+
+                <div class="grupo-formulario">
+
+                    <label for="buscarMuestra">
+                        Código de muestra
+                    </label>
+
+                    <input
+                        type="text"
+                        id="buscarMuestra"
+                        placeholder="Ejemplo: M-2026-0015"
+                    >
+
+                </div>
+
+
+                <button
+                    type="button"
+                    class="boton-principal"
+                    id="botonBuscar"
+                >
+                    Buscar muestra
+                </button>
+
+
+                <div id="mensajeHistorial"></div>
+
+            </section>
+
+
+
+            <!-- TABLA -->
+
+            <section class="panel-dashboard">
+
+                <h2>
+                    Historial registrado
+                </h2>
+
+
+                <table class="tabla-muestras">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                Código
+                            </th>
+
+                            <th>
+                                Producto
+                            </th>
+
+                            <th>
+                                Fecha de recepción
+                            </th>
+
+                            <th>
+                                Análisis
+                            </th>
+
+                            <th>
+                                Resultado
+                            </th>
+
+                            <th>
+                                Estado
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="tablaHistorial">
+
+                        <tr>
+
+                            <td>
+                                M-2026-0015
+                            </td>
+
+                            <td>
+                                Leche pasteurizada
+                            </td>
+
+                            <td>
+                                03/09/2026
+                            </td>
+
+                            <td>
+                                Coliformes totales
+                            </td>
+
+                            <td>
+                                25 UFC/g
+                            </td>
+
+                            <td>
+                                Validado
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                M-2026-0016
+                            </td>
+
+                            <td>
+                                Queso fresco
+                            </td>
+
+                            <td>
+                                04/09/2026
+                            </td>
+
+                            <td>
+                                Aerobios mesófilos
+                            </td>
+
+                            <td>
+                                150 UFC/g
+                            </td>
+
+                            <td>
+                                Requiere revisión
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                M-2026-0018
+                            </td>
+
+                            <td>
+                                Yogur
+                            </td>
+
+                            <td>
+                                05/09/2026
+                            </td>
+
+                            <td>
+                                Escherichia coli
+                            </td>
+
+                            <td>
+                                Pendiente
+                            </td>
+
+                            <td>
+                                Pendiente
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+
+        </main>
+
+    </div>
+
+
+    <script src="historial.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reportes - BioPulse IA</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+
+<body>
+
+
+    <!-- BARRA SUPERIOR -->
+
+    <header class="barra-superior">
+
+        <div class="nombre-sistema">
+            <img
+             src="imagenes/logo-biopulse.png"
+             alt="Logotipo de BioPulse IA"
+             class="logo-barra"
+            >
+            <span>BioPulse IA </span> 
+        </div>
+
+
+        <div class="informacion-usuario">
+
+            <span>Administrador</span>
+
+            <span class="idioma-dashboard">
+                Español
+            </span>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- CONTENEDOR PRINCIPAL -->
+
+    <div class="contenedor-dashboard">
+
+
+        <!-- MENÚ LATERAL -->
+
+        <aside class="menu-lateral">
+
+            <div class="menu-titulo">
+                Menú principal
+            </div>
+
+
+            <a href="dashboard.html" class="menu-opcion">
+                Dashboard
+            </a>
+
+
+            <a href="muestras.html" class="menu-opcion">
+                Muestras
+            </a>
+
+
+            <a href="resultados.html" class="menu-opcion">
+                Resultados
+            </a>
+
+
+            <a href="historial.html" class="menu-opcion">
+                Historial
+            </a>
+
+
+            <a href="trazabilidad.html" class="menu-opcion">
+                Trazabilidad
+            </a>
+
+
+            <a href="reportes.html" class="menu-opcion activa">
+                Reportes
+            </a>
+
+
+            <a href="estadisticas.html" class="menu-opcion">
+                Estadísticas
+            </a>
+
+
+            <a href="validacion.html" class="menu-opcion">
+                Validación
+            </a>
+
+
+            <a href="personal.html" class="menu-opcion">
+                Personal autorizado
+            </a>
+
+
+            <a href="index.html" class="menu-opcion cerrar-sesion">
+                Cerrar sesión
+            </a>
+
+        </aside>
+
+
+
+        <!-- CONTENIDO PRINCIPAL -->
+
+        <main class="contenido-dashboard">
+
+
+            <div class="encabezado-dashboard">
+
+                <h1>
+                    Reportes microbiológicos
+                </h1>
+
+                <p>
+                    Consulta y generación de reportes relacionados con los resultados microbiológicos.
+                </p>
+
+            </div>
+
+
+
+            <!-- FILTROS -->
+
+            <section class="panel-dashboard">
+
+                <h2>
+                    Generar reporte
+                </h2>
+
+
+                <form id="formularioReporte">
+
+
+                    <div class="grupo-formulario">
+
+                        <label for="tipoReporte">
+                            Tipo de reporte
+                        </label>
+
+                        <select id="tipoReporte">
+
+                            <option value="">
+                                Seleccione un tipo de reporte
+                            </option>
+
+                            <option value="resultados">
+                                Resultados microbiológicos
+                            </option>
+
+                            <option value="muestras">
+                                Muestras registradas
+                            </option>
+
+                            <option value="alertas">
+                                Alertas y resultados fuera de rango
+                            </option>
+
+                            <option value="validacion">
+                                Resultados validados
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+
+                    <div class="grupo-formulario">
+
+                        <label for="fechaInicio">
+                            Fecha inicial
+                        </label>
+
+                        <input
+                            type="date"
+                            id="fechaInicio"
+                        >
+
+                    </div>
+
+
+
+                    <div class="grupo-formulario">
+
+                        <label for="fechaFin">
+                            Fecha final
+                        </label>
+
+                        <input
+                            type="date"
+                            id="fechaFin"
+                        >
+
+                    </div>
+
+
+
+                    <button
+                        type="submit"
+                        class="boton-principal"
+                    >
+                        Generar reporte
+                    </button>
+
+
+                    <div id="mensajeReporte"></div>
+
+
+                </form>
+
+            </section>
+
+
+
+            <!-- RESUMEN -->
+
+            <section class="panel-dashboard">
+
+                <h2>
+                    Resumen del reporte
+                </h2>
+
+
+                <div class="resumen-reportes">
+
+
+                    <div class="tarjeta-reporte">
+
+                        <h3>
+                            Muestras analizadas
+                        </h3>
+
+                        <p class="numero-reporte">
+                            128
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="tarjeta-reporte">
+
+                        <h3>
+                            Resultados registrados
+                        </h3>
+
+                        <p class="numero-reporte">
+                            246
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="tarjeta-reporte">
+
+                        <h3>
+                            Resultados fuera de rango
+                        </h3>
+
+                        <p class="numero-reporte">
+                            7
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="tarjeta-reporte">
+
+                        <h3>
+                            Resultados validados
+                        </h3>
+
+                        <p class="numero-reporte">
+                            119
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+
+            <!-- REPORTES RECIENTES -->
+
+            <section class="panel-dashboard">
+
+                <h2>
+                    Reportes recientes
+                </h2>
+
+
+                <table class="tabla-muestras">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                Reporte
+                            </th>
+
+                            <th>
+                                Fecha
+                            </th>
+
+                            <th>
+                                Usuario
+                            </th>
+
+                            <th>
+                                Estado
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>
+                                Resultados microbiológicos
+                            </td>
+
+                            <td>
+                                05/09/2026
+                            </td>
+
+                            <td>
+                                Administrador
+                            </td>
+
+                            <td>
+                                Generado
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                Alertas y resultados fuera de rango
+                            </td>
+
+                            <td>
+                                04/09/2026
+                            </td>
+
+                            <td>
+                                Supervisor
+                            </td>
+
+                            <td>
+                                Generado
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                Muestras registradas
+                            </td>
+
+                            <td>
+                                03/09/2026
+                            </td>
+
+                            <td>
+                                Analista
+                            </td>
+
+                            <td>
+                                Generado
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+
+        </main>
+
+    </div>
+
+
+
+    <script src="reportes.js"></script>
+
+</body>
+
+</html>
